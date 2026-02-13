@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Laugh Plan</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body>
+
+  <div class="page">
+
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand-logo">😂</span>
+        <span class="brand-name">Daily Laugh Plan</span>
+        <span class="brand-logo">😂</span>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link" href="#generator">Generator</a>
+        <a class="nav-link" href="#saved">My Laughs</a>
+        <a class="nav-link" href="#settings">Settings</a>
+      </nav>
+
+      <div class="saved-badge" aria-label="Saved jokes count">
+        <span class="saved-icon">⭐</span>
+        <span id="savedCount">0</span>
+      </div>
+    </header>
+
+    <main class="site-main">
+
+      <section class="controls" id="settings">
+        <h1 class="panel-title">Controls</h1>
+
+        <fieldset class="control-group">
+          <legend class="control-legend">Mood</legend>
+          <div class="mood-row">
+            <button class="chip" type="button" data-mood="happy">🙂 Happy</button>
+            <button class="chip" type="button" data-mood="neutral">😐 Neutral</button>
+            <button class="chip" type="button" data-mood="stressed">😤 Stressed</button>
+            <button class="chip" type="button" data-mood="random">🎲 Random</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="control-group">
+          <legend class="control-legend">Categories</legend>
+          <label class="check">
+            <input id="catProgramming" type="checkbox" checked>
+            Programming
+          </label>
+
+          <label class="check">
+            <input id="catMisc" type="checkbox" checked>
+            Misc
+          </label>
+        </fieldset>
+
+        <fieldset class="control-group">
+          <legend class="control-legend">Safety</legend>
+          <label class="check">
+            <input id="safeMode" type="checkbox" checked>
+            Safe mode
+          </label>
+        </fieldset>
+
+        <div class="actions">
+          <button id="btnGetJoke" class="btn" type="button">Get Random Joke</button>
+          <button id="btnSaveJoke" class="btn btn-secondary" type="button" disabled>Save Joke</button>
+          <button id="btnClearHistory" class="btn btn-ghost" type="button">Clear History</button>
+        </div>
+      </section>
+
+      <section class="joke-panel" id="generator">
+        <h2 class="panel-title">Today's Pick</h2>
+
+        <article class="joke-card" aria-live="polite">
+          <p class="joke-meta">
+            <span id="jokeCategory">Category: —</span>
+          </p>
+
+          <p class="joke-setup" id="jokeSetup">Click “Get Random Joke”.</p>
+          <p class="joke-delivery" id="jokeDelivery"></p>
+
+          <p class="joke-note" id="jokeNote"></p>
+        </article>
+
+        <section class="saved-panel" id="saved">
+          <h2 class="panel-title">My Laughs</h2>
+          <div id="savedList" class="saved-list"></div>
+        </section>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <small>Built with JavaScript + CSS Grid • Uses a public jokes API</small>
+    </footer>
+
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
+
+
+
